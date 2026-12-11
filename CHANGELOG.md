@@ -1,5 +1,15 @@
 # Change log
 
+## Unreleased standards alignment update - 2026-12-11
+
+- Added [NIST Privacy Framework 1.1 alignment](docs/NIST_PF_1_1_ALIGNMENT.md) against final NIST CSWP 40 published 8 December 2026.
+- Added PF 1.1 Current Profile / Target Profile traceability and production requirements for data inventories, data maps, privacy-risk registers, evidence ownership and standards-change review.
+- Added NIST IR 8587 as guidance for **identity/access tokens and assertions** used by control-plane IAM. It is explicitly not treated as a standard for ATDA's local random Path B interaction token.
+- Updated README, technical specification, threat model and privacy proof.
+- No Path B algorithm, k=50 gate, differential-privacy claim, Path A detection logic, hardware capability or production-readiness claim changed.
+- No NIST, FIPS, ISO/IEC, IEC 62443 or GDPR certification/compliance claim is made.
+- NIST's dedicated PF 1.1-to-CSF 2.0 mapping is treated as forthcoming supplemental material; ATDA's interim mapping is project-authored and requires a delta review when the official NIST mapping is published.
+
 ## Unreleased documentation update - 2026-10-30
 
 - Created [`docs/RELATED_WORK_AND_PRIOR_ART.md`](docs/RELATED_WORK_AND_PRIOR_ART.md): a source-linked prior-art comparison of known DP methods, adaptive streaming, data diodes, hazard sensing and related patent publications, with claim boundaries and gaps.
