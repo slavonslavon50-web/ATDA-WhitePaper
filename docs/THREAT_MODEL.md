@@ -93,9 +93,12 @@ ROOT: covert persistent endpoint control
 - **GATE-SEC-06:** no privileged route from analytics side into Path A incident engine.
 - **GATE-SEC-07:** release geometry, clock checks, payload schema and test coverage independently audited.
 - **GATE-SEC-08:** no production claim until integrated hardware tests, privacy DPIA and sector assessment.
+- **GATE-SEC-09:** where control-plane identity/access tokens or assertions are used, demonstrate bounded lifetime, issuer/audience/scope verification, protected signing keys, rotation and revocation consistent with NIST IR 8587. This gate does not apply to the local random Path B interaction token as an identity credential.
 
 ## Framework mapping (subject to control tailoring)
 
+- **NIST Privacy Framework 1.1 (CSWP 40):** ID.IM-P inventory/mapping; ID.RA-P privacy risk assessment; GV.PO-P/GV.RM-P/GV.OV-P governance, strategy and oversight; GV.DE-P ecosystem risk; GV.MT-P monitoring; CT.DM-P data processing management; CT.DP-P disassociated processing; PR.AA-P/PR.DS-P/PR.PS-P/PR.IR-P access, data security, platform security and resilience; CM.AW-P processing awareness. See [NIST PF 1.1 alignment](NIST_PF_1_1_ALIGNMENT.md).
+- **NIST IR 8587:** identity/access token and assertion protection for control-plane IAM; not a privacy guarantee for Path B interaction tokens.
 - NIST SP 800-53 Rev.5: IA-3 device identification/authentication; SC-7 boundary protection; SC-12/13 cryptographic key establishment/protection; SI-7 software/firmware integrity; AU-9 audit protection; SR-11 component authenticity.
 - ISO/IEC 27001:2022 Annex A 5.19 supplier relationships, 8.24 cryptography, 8.9 configuration management, 8.15 logging.
 - IEC 62443-3-3 SR 1.1 identification/authentication, SR 3.4 software/information integrity, SR 4.3 use of cryptography; allocation to security levels requires integrator assessment.
