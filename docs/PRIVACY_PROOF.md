@@ -49,6 +49,7 @@ A site-level aggregate can become identifying when site traffic is sparse or whe
 5. Composition evidence: quantify privacy impact across time, sites, baselines and external queries, not only one row of noise.
 6. Legal evidence: DPIA, DPO sign-off, purpose limitation and documented re-identification threat model. GDPR anonymisation cannot be inferred from use of `k` or `epsilon` alone.
 7. Release-decision evidence: explicitly state that the gate timing is NOT covered by a pure epsilon-DP guarantee. Confirm no marketing/security-claim copy contradicts this.
+8. **PF 1.1 traceability:** maintain the data-processing inventory and map (ID.IM-P), privacy-risk assessment (ID.RA-P), governance/monitoring record (GV.PO-P/GV.MT-P), data-management evidence (CT.DM-P/CT.DP-P) and protection evidence (PR-P) defined in [NIST_PF_1_1_ALIGNMENT.md](NIST_PF_1_1_ALIGNMENT.md). Framework alignment does not change the mathematical limitation above.
 
 ## 7. Reference sources
 
@@ -59,6 +60,7 @@ For attribution of the established geometric mechanism and differentiation betwe
 
 
 - Dwork and Roth, *The Algorithmic Foundations of Differential Privacy*, 2014 (standard DP definition).
+- NIST Privacy Framework 1.1 (CSWP 40, 08 December 2026): privacy risk-management outcomes and traceability; not a proof of DP or legal anonymisation.
 - NIST SP 800-53 Rev.5: privacy and access-control protections; not a proof of DP.
 - EDPB, *Guidelines 02/2026 on Anonymisation* (public consultation draft, 08 July 2026): https://www.edpb.europa.eu/documents/guideline/guidelines-022026-on-anonymisation_en
 - GDPR Art. 5(1)(b)-(c), Art.25 and Art.35: https://eur-lex.europa.eu/eli/reg/2016/679/oj
