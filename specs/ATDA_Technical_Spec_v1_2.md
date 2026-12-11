@@ -8,6 +8,17 @@
 
 > **Normative distinction.** `SHALL` means a proposed mandatory system requirement subject to deployment contract and audit; `SHOULD` means a recommended engineering control; `MAY` means optional. This public document is not a government-issued standard or certification.
 
+
+### December 2026 standards alignment addendum
+
+**Documentation update: 11 December 2026. No runtime or detection algorithm change.** NIST finalized **Privacy Framework 1.1 (NIST CSWP 40)** on 8 December 2026. ATDA now treats PF 1.1 as an explicit privacy-risk-management reference alongside NIST SP 800-53, CSF 2.0, GDPR, ISO/IEC 27001 and IEC 62443.
+
+The project-authored mapping is maintained in [docs/NIST_PF_1_1_ALIGNMENT.md](../docs/NIST_PF_1_1_ALIGNMENT.md). It maps ATDA evidence and gaps to ID-P, GV-P, CT-P, CM-P and PR-P categories and defines additional requirements for data-processing inventories, verifiable data maps, privacy requirements traceability, signed privacy policy, control-plane token protection and standards-change review.
+
+This update **does not** convert ATDA into a NIST-certified or NIST-compliant system. PF 1.1 is a voluntary framework. As of 11 December 2026, NIST describes a dedicated PF 1.1-to-CSF 2.0 mapping as forthcoming supplemental material. Any ATDA PF-to-CSF relationships documented before that publication are project-authored and provisional.
+
+NIST IR 8587 is additionally relevant where ATDA deployments use identity/access tokens or assertions for operator, gateway, API, cloud or workload access. It does **not** apply merely because the Path B deduplication primitive is also called a token; the latter is random local interaction state and must never carry identity semantics.
+
 ## 1. Executive safety case and priorities
 
 ATDA addresses two specific infrastructure problems. First, high-consequence chemical threats may need urgent escalation, but incidental environmental contamination must not trigger unsustainable emergency traffic. Second, background narcotics or biohazard observations can inform public health and infrastructure planning only if data are structurally unable to reconstruct a person's payments, travel or access history. A purely software-based deletion of payment IDs after ingest is insufficient: identity isolation must occur before Path B memory is exposed to untrusted processing.

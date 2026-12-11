@@ -5,7 +5,7 @@
 ATDA (*Anonymous Trace-Detection Analytics*) is a **public research architecture** by V. Panov for separating high-consequence safety alerts from background chemical-trace statistics. It proposes physically independent payment and sensor trust domains, constrained data schemas, an adaptive local **k >= 50 interaction-event** release gate, and a long-term post-quantum security migration plan.
 
 [![ATDA reference tests](https://github.com/slavonslavon50-web/ATDA-WhitePaper/actions/workflows/ci.yml/badge.svg)](https://github.com/slavonslavon50-web/ATDA-WhitePaper/actions/workflows/ci.yml)
-[**Related work & prior art**](docs/RELATED_WORK_AND_PRIOR_ART.md) · [**Prior-art website**](https://slavonslavon50-web.github.io/ATDA-WhitePaper/related-work.html) · [**Open the live interactive demo**](https://slavonslavon50-web.github.io/ATDA-WhitePaper/) · [Read the specification](specs/ATDA_Technical_Spec_v1_2.md) · [Inspect the privacy analysis](docs/PRIVACY_PROOF.md) · [Review hardware proposal](hardware/HW01_ARCHITECTURE.md) · [Contribute technical feedback](CONTRIBUTING.md)
+[**NIST PF 1.1 alignment**](docs/NIST_PF_1_1_ALIGNMENT.md) · [**Related work & prior art**](docs/RELATED_WORK_AND_PRIOR_ART.md) · [**Prior-art website**](https://slavonslavon50-web.github.io/ATDA-WhitePaper/related-work.html) · [**Open the live interactive demo**](https://slavonslavon50-web.github.io/ATDA-WhitePaper/) · [Read the specification](specs/ATDA_Technical_Spec_v1_2.md) · [Inspect the privacy analysis](docs/PRIVACY_PROOF.md) · [Review hardware proposal](hardware/HW01_ARCHITECTURE.md) · [Contribute technical feedback](CONTRIBUTING.md)
 
 > **Maturity:** a reconstructed, unit-tested **synthetic-data research reference**, **not a deployed chemical detector**. No hardware PII isolation, sensor performance, end-to-end anonymisation, FIPS validation or industrial certification is claimed.
 
@@ -57,6 +57,12 @@ Cleaning interferents are designed to trigger maintenance handling, **not a secu
 
 Further reading: [machine-readable manifest](manifest/ATDA_Privacy_Safety_Manifest_v1_2.json) · [TCO and engineering roadmap](docs/TCO_AND_ROADMAP.md).
 
+## December 2026 privacy-framework alignment
+
+NIST finalized **Privacy Framework 1.1 (CSWP 40)** on 8 December 2026. ATDA now has a project-authored [PF 1.1 alignment profile](docs/NIST_PF_1_1_ALIGNMENT.md) covering the dual-path architecture, hardware PII-isolation requirement, privacy-risk register, governance controls and evidence gaps.
+
+This is an **alignment and traceability exercise, not certification**. ATDA does not claim NIST certification, GDPR anonymisation, FIPS 140-3 validation, ISO/IEC 27001 certification or IEC 62443 certification. NIST's dedicated PF 1.1-to-CSF 2.0 mapping is treated as forthcoming supplemental material; ATDA will reconcile its project-authored mapping when NIST publishes it.
+
 ## Reproduce the checks
 
 ```bash
@@ -97,7 +103,7 @@ ATDA combines **established engineering methods** in a project-specific research
 
 - **Original architecture:** V. Panov, white paper dated **5 December 2025**. GitHub created 5 December 2025; the historical single-file commit is dated 30 January 2026.
 - **Current reference:** reconstructed software and security documents dated **27 October 2026**. The original commit remains intact. See [provenance](docs/PROVENANCE.md) and [citation metadata](CITATION.cff).
-- The design discusses NIST SP 800-53, FIPS 203/204/205, GDPR Articles 5/25/35, ISO/IEC 27001 and IEC 62443 as *references*, **not certifications or endorsements**.
+- The design discusses NIST Privacy Framework 1.1 (CSWP 40), NIST SP 800-53, FIPS 203/204/205, GDPR Articles 5/25/35, ISO/IEC 27001 and IEC 62443 as *references*, **not certifications or endorsements**.
 - The original white paper described an open defensive disclosure. **No code licence has yet been selected**: public accessibility alone does not grant an unrestricted right to reuse code. [Security reporting policy](SECURITY.md).
 
 **ATDA seeks a measurable privacy boundary, not a claim that surveillance becomes harmless when its data are aggregated.**
